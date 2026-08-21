@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pequenos Encantos | Moda Infantil</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="header">
+
+        <div class="logo">
+            <span>✦</span>
+            Pequenos
+            <strong>Encantos</strong>
+        </div>
+
+        <nav class="menu">
+            <a href="#inicio">Início</a>
+            <a href="#produtos">Produtos</a>
+            <a href="#sobre">Sobre nós</a>
+            <a href="#contato">Contato</a>
+        </nav>
+
+        <button class="cart-button" onclick="abrirCarrinho()">
+            🛒
+            <span id="contadorCarrinho">0</span>
+        </button>
+
+    </header>
+
+
+    <!-- BANNER PRINCIPAL -->
+    <main>
+
+        <section class="hero" id="inicio">
+
+            <div class="hero-text">
+
+                <span class="tag">✨ NOVA COLEÇÃO</span>
+
+                <h1>
+                    Pequenos looks,
+                    <span>grandes aventuras!</span>
+                </h1>
+
+                <p>
+                    Roupinhas confortáveis, divertidas e cheias de estilo
+                    para deixar cada momento da infância ainda mais especial.
+                </p>
+
+                <a href="#produtos" class="hero-button">
+                    Ver coleção
+                </a>
+
+            </div>
+
+            <div class="hero-image">
+                <div class="circle"></div>
+
+                <div class="clothes">
+                    👕
+                </div>
+
+                <div class="star star1">✦</div>
+                <div class="star star2">✦</div>
+                <div class="star star3">✦</div>
+            </div>
+
+        </section>
+
+
+        <!-- BENEFÍCIOS -->
+        <section class="benefits">
+
+            <div class="benefit">
+                <div class="benefit-icon">🚚</div>
+                <div>
+                    <h3>Entrega rápida</h3>
+                    <p>Receba seu pedido com segurança.</p>
+                </div>
+            </div>
+
+            <div class="benefit">
+                <div class="benefit-icon">💳</div>
+                <div>
+                    <h3>Pagamento seguro</h3>
+                    <p>Compre com tranquilidade.</p>
+                </div>
+            </div>
+
+            <div class="benefit">
+                <div class="benefit-icon">💖</div>
+                <div>
+                    <h3>Feito com carinho</h3>
+                    <p>Produtos escolhidos para crianças.</p>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- PRODUTOS -->
+        <section class="products-section" id="produtos">
+
+            <div class="section-title">
+
+                <span>♡ NOSSA COLEÇÃO</span>
+
+                <h2>Escolha o look perfeito</h2>
+
+                <p>
+                    Encontre peças lindas e confortáveis para todos os momentos.
+                </p>
+
+            </div>
+
+
+            <!-- FILTROS -->
+            <div class="filters">
+
+                <button class="filter active" onclick="filtrarProdutos('todos', this)">
+                    Todos
+                </button>
+
+                <button class="filter" onclick="filtrarProdutos('meninas', this)">
+                    Meninas
+                </button>
+
+                <button class="filter" onclick="filtrarProdutos('meninos', this)">
+                    Meninos
+                </button>
+
+                <button class="filter" onclick="filtrarProdutos('bebes', this)">
+                    Bebês
+                </button>
+
+            </div>
+
+
+            <!-- CARDS -->
+            <div class="products-grid" id="productsGrid">
+
+                <div class="product-card" data-category="meninas">
+
+                    <div class="product-image pink">
+                        <span class="favorite">♡</span>
+                        <div class="clothing-icon">👗</div>
+                        <span class="product-label">NOVO</span>
+                    </div>
+
+                    <div class="product-info">
+
+                        <small>MENINAS</small>
+
+                        <h3>Vestido Florido</h3>
+
+                        <p class="description">
+                            Vestido leve e confortável.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>R$ 89,90</strong>
+
+                            <button onclick="adicionarCarrinho('Vestido Florido', 89.90)">
+                                +
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="product-card" data-category="meninos">
+
+                    <div class="product-image blue">
+                        <span class="favorite">♡</span>
+                        <div class="clothing-icon">👕</div>
+                        <span class="product-label">DESTAQUE</span>
+                    </div>
+
+                    <div class="product-info">
+
+                        <small>MENINOS</small>
+
+                        <h3>Conjunto Aventura</h3>
+
+                        <p class="description">
+                            Camiseta e bermuda confortáveis.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>R$ 99,90</strong>
+
+                            <button onclick="adicionarCarrinho('Conjunto Aventura', 99.90)">
+                                +
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="product-card" data-category="bebes">
+
+                    <div class="product-image yellow">
+                        <span class="favorite">♡</span>
+                        <div class="clothing-icon">🧸</div>
+                        <span class="product-label">FOFURA</span>
+                    </div>
+
+                    <div class="product-info">
+
+                        <small>BEBÊS</small>
+
+                        <h3>Body Ursinho</h3>
+
+                        <p class="description">
+                            Body macio para os pequenos.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>R$ 59,90</strong>
+
+                            <button onclick="adicionarCarrinho('Body Ursinho', 59.90)">
+                                +
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="product-card" data-category="meninas">
+
+                    <div class="product-image purple">
+                        <span class="favorite">♡</span>
+                        <div class="clothing-icon">🩰</div>
+                    </div>
+
+                    <div class="product-info">
+
+                        <small>MENINAS</small>
+
+                        <h3>Conjunto Bailarina</h3>
+
+                        <p class="description">
+                            Delicado, confortável e divertido.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>R$ 109,90</strong>
+
+                            <button onclick="adicionarCarrinho('Conjunto Bailarina', 109.90)">
+                                +
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="product-card" data-category="meninos">
+
+                    <div class="product-image green">
+                        <span class="favorite">♡</span>
+                        <div class="clothing-icon">🧢</div>
+                    </div>
+
+                    <div class="product-info">
+
+                        <small>MENINOS</small>
+
+                        <h3>Look Explorador</h3>
+
+                        <p class="description">
+                            Ideal para brincar e se divertir.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>R$ 119,90</strong>
+
+                            <button onclick="adicionarCarrinho('Look Explorador', 119.90)">
+                                +
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="product-card" data-category="bebes">
+
+                    <div class="product-image orange">
+                        <span class="favorite">♡</span>
+                        <div class="clothing-icon">🐣</div>
+                    </div>
+
+                    <div class="product-info">
+
+                        <small>BEBÊS</small>
+
+                        <h3>Kit Bebê Feliz</h3>
+
+                        <p class="description">
+                            Kit especial para o dia a dia.
+                        </p>
+
+                        <div class="product-bottom">
+
+                            <strong>R$ 79,90</strong>
+
+                            <button onclick="adicionarCarrinho('Kit Bebê Feliz', 79.90)">
+                                +
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SOBRE -->
+        <section class="about" id="sobre">
+
+            <div class="about-decoration">
+                ✦
+            </div>
+
+            <div class="about-text">
+
+                <span>💗 SOBRE A LOJA</span>
+
+                <h2>
+                    Vestindo a infância
+                    com alegria!
+                </h2>
+
+                <p>
+                    A Pequenos Encantos nasceu para trazer roupas infantis
+                    bonitas, confortáveis e especiais para cada fase da infância.
+                </p>
+
+                <p>
+                    Selecionamos cada peça pensando no conforto das crianças
+                    e na praticidade para os pais.
+                </p>
+
+                <a href="#contato" class="about-button">
+                    Fale conosco
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTATO -->
+        <section class="contact" id="contato">
+
+            <div class="section-title">
+
+                <span>♡ FALE CONOSCO</span>
+
+                <h2>Estamos esperando por você!</h2>
+
+                <p>
+                    Entre em contato e tire suas dúvidas.
+                </p>
+
+            </div>
+
+            <div class="contact-cards">
+
+                <div class="contact-card">
+                    <div>📱</div>
+                    <h3>WhatsApp</h3>
+                    <p>(92) 99999-9999</p>
+                </div>
+
+                <div class="contact-card">
+                    <div>📸</div>
+                    <h3>Instagram</h3>
+                    <p>@pequenosencantos</p>
+                </div>
+
+                <div class="contact-card">
+                    <div>📍</div>
+                    <h3>Nossa loja</h3>
+                    <p>Manaus - AM</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <div class="footer-logo">
+            ✦ Pequenos <strong>Encantos</strong>
+        </div>
+
+        <p>
+            Moda infantil feita com carinho. 💗
+        </p>
+
+        <div class="footer-line"></div>
+
+        <small>
+            © 2026 Pequenos Encantos. Todos os direitos reservados.
+        </small>
+
+    </footer>
+
+
+    <!-- CARRINHO -->
+    <div class="cart-overlay" id="cartOverlay" onclick="fecharCarrinho()"></div>
+
+    <aside class="cart" id="cart">
+
+        <div class="cart-header">
+
+            <h2>🛒 Meu carrinho</h2>
+
+            <button onclick="fecharCarrinho()">×</button>
+
+        </div>
+
+        <div id="cartItems" class="cart-items">
+
+            <p class="empty-cart">
+                Seu carrinho está vazio.
+            </p>
+
+        </div>
+
+        <div class="cart-footer">
+
+            <div class="total">
+                <span>Total</span>
+                <strong id="cartTotal">R$ 0,00</strong>
+            </div>
+
+            <button class="checkout" onclick="finalizarPedido()">
+                Finalizar pedido pelo WhatsApp
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
